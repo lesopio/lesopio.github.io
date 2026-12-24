@@ -72,3 +72,12 @@ if(intro){
  document.addEventListener('visibilitychange',sync);
  sync();
 }
+
+const publicHosts = ['lesopio.github.io','lesopio.mulao.cloud','lesopio.cestleng.workers.dev'];
+if (publicHosts.includes(location.hostname)) {
+  document.querySelectorAll('.friends a').forEach(link => {
+    const target = new URL(link.href);
+    target.searchParams.set('ref', location.hostname);
+    link.href = target.href;
+  });
+}
