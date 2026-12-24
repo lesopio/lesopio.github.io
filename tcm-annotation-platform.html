@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本草古籍标注平台 · lesopio</title>
+<meta name="description" content="lesopio 的个人主页。古籍 OCR、离线相册、音乐播放器，还有一扇开往四季的车窗。">
+<meta name="theme-color" content="#faf9f6">
+<link rel="icon" href="assets/avatar.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 13.7A9 9 0 0 1 10.3 3.3a9 9 0 1 0 10.4 10.4Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="bloom" viewBox="0 0 24 24"><path d="M12 7C10-1 1 4 7 10C-2 9 1 20 9 15C4 23 16 24 14 16C20 23 26 13 17 12C26 9 19 0 12 7Z"/><circle cx="12" cy="12" r="1.6"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="M5 18C-2 5 14 7 21 2C21 17 14 24 5 18ZM3 21l12-12"/></symbol>
+<symbol id="flake" viewBox="0 0 24 24"><path d="M12 1v22M2.5 6.5l19 11m-19 0 19-11M9 3l3 3 3-3M9 21l3-3 3 3M3 10l4-1-1-4m12 0-1 4 4 1M3 14l4 1-1 4m12 0-1-4 4-1"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.11.8-.25.8-.56v-2.2c-3.2.7-3.87-1.35-3.87-1.35-.52-1.32-1.28-1.67-1.28-1.67-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.3-.52-1.47.11-3.05 0 0 .97-.31 3.16 1.18a11.2 11.2 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+</defs></svg>
+<div class="wrap">
+<header>
+<a class="logo" href="index.html" aria-label="lesopio 首页"><img src="assets/avatar.jpg" alt=""><span>lesopio</span></a>
+<nav class="menu" aria-label="主导航"><a href="index.html">首页</a><a aria-current="page" href="projects.html">项目</a><a href="articles.html">文章</a><a href="links.html">资源与友链</a><a href="about.html">关于</a><div class="social"><a class="tool" href="https://github.com/lesopio" aria-label="GitHub 主页" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#git"/></svg></a><a class="tool" aria-label="知乎主页" title="知乎主页" href="https://www.zhihu.com/people/45-8-44-43-84" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="zhihu" aria-hidden="true" fill="currentColor"><path d="M5.721 0C2.251 0 0 2.25 0 5.719V18.28C0 21.751 2.252 24 5.721 24h12.56C21.751 24 24 21.75 24 18.281V5.72C24 2.249 21.75 0 18.281 0zm1.964 4.078c-.271.73-.5 1.434-.68 2.11h4.587c.545-.006.445 1.168.445 1.171H9.384a58.104 58.104 0 01-.112 3.797h2.712c.388.023.393 1.251.393 1.266H9.183a9.223 9.223 0 01-.408 2.102l.757-.604c.452.456 1.512 1.712 1.906 2.177.473.681.063 2.081.063 2.081l-2.794-3.382c-.653 2.518-1.845 3.607-1.845 3.607-.523.468-1.58.82-2.64.516 2.218-1.73 3.44-3.917 3.667-6.497H4.491c0-.015.197-1.243.806-1.266h2.71c.024-.32.086-3.254.086-3.797H6.598c-.136.406-.158.447-.268.753-.594 1.095-1.603 1.122-1.907 1.155.906-1.821 1.416-3.6 1.591-4.064.425-1.124 1.671-1.125 1.671-1.125zM13.078 6h6.377v11.33h-2.573l-2.184 1.373-.401-1.373h-1.219zm1.313 1.219v8.86h.623l.263.937 1.455-.938h1.456v-8.86z"/></svg></a><button class="tool" id="full" aria-label="全屏" title="全屏"><svg class="ic" viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg></button><button class="tool" id="theme" aria-label="切换到深色模式"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#moon"/></svg></button></div>
+</nav></header>
+<main><div class="reader"><aside><a href="projects.html">全部项目</a><a href="CookieMusic.html">CookieMusic</a><a href="photosee.html">PhotoSee</a><a href="tcm-annotation-platform.html" aria-current="page">本草古籍标注平台</a><a href="evil-ccusage.html">evil-ccusage</a></aside><article><h1>本草古籍标注平台</h1><div class="source">lesopio / tcm-annotation-platform · README<a href="https://github.com/lesopio/tcm-annotation-platform" target="_blank" rel="noopener">GitHub 仓库</a></div><div class="prose">
+<p>面向中医古籍（本草文献）数字化的多用户标注系统。覆盖 <strong>图像预处理 → OCR 预标注 → 版面/层累结构标注 → 单字校对 → 语义标注 → 质量审核 → 知识图谱构建</strong> 的完整流程，支持管理员 / 标注员 / 审核员三角色协作。</p>
+<blockquote>
+<p>本仓库只包含系统代码，<strong>不包含任何古籍影像、标注数据、数据库文件或密钥</strong>。书籍 PDF、页面图片、OCR 结果和标注记录均由系统在本地运行时生成和存储。</p>
+</blockquote>
+<h2 id="功能特性">功能特性</h2>
+<h3>页面标注（Schema v2）</h3>
+<ul>
+<li><strong>书籍管理</strong>：上传 PDF、自动渲染页面、页面预处理（二值化/去噪等）。</li>
+<li><strong>OCR 预标注</strong>：预留 PaddleOCR-VL-1.6 与 PP-OCRv5 云端接口，管理员手动发起批次、逐页预览确认后才导入初标；未配置 Token 时可全程人工标注。</li>
+<li><strong>三阶段标注</strong>：区域标注 → 版面与层累结构 → 单字校对；自动保存带版本号，防止旧数据覆盖新数据。</li>
+<li><strong>自定义实体层</strong>：C1–C10 实体层名称、颜色、说明全部可配置。</li>
+<li><strong>可视化工作流</strong>：受约束 DAG 编辑器，强制保留区域、版面/层累、单字三个核心节点，可插入 OCR、阶段审核、终审、导出节点；模板发布后形成不可变版本。</li>
+<li><strong>导出</strong>：v2 JSON、版面 COCO、字符 COCO、兼容 <code>final.json</code> 与自定义字形 ZIP。</li>
+</ul>
+<h3>语义标注与知识图谱（Schema v3）</h3>
+<ul>
+<li><strong>文本单元</strong>：维护卷、章、条文、医案、医论文本单元。</li>
+<li><strong>语义预标注</strong>：OpenAI Chat Completions 兼容接口（自填 Base URL / API Key / 模型名），未配置时人工标注不受影响。</li>
+<li><strong>标注规范中心</strong>：版本、状态、适用范围与正反例管理。</li>
+<li><strong>质量中心</strong>：双人盲标、F1 / Kappa 指标、不可覆盖的专家裁决。</li>
+<li><strong>知识图谱</strong>：从已审核数据构建图谱、查询传承关系，导出 JSON / CSV / GraphML。</li>
+<li><strong>研究辅助</strong>：基于已审核语料的证据型问答、医案检索与疾病研究。</li>
+<li><strong>CJK 支持</strong>：Unicode/Unihan 索引批量导入、书内自定义字。</li>
+</ul>
+<h2 id="技术栈">技术栈</h2>
+<table>
+<thead>
+<tr>
+<th>端</th>
+<th>技术</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>后端</td>
+<td>Python · FastAPI · SQLAlchemy · SQLite</td>
+</tr>
+<tr>
+<td>前端</td>
+<td>React · TypeScript · Vite</td>
+</tr>
+<tr>
+<td>外部模型</td>
+<td>PaddleOCR-VL（可选）· 任意 OpenAI 兼容语义模型（可选）</td>
+</tr>
+</tbody>
+</table>
+<h2 id="快速开始">快速开始</h2>
+<h3>1. 环境变量</h3>
+<pre><code class="language-powershell">copy .env.example .env
+</code></pre>
+<p>按需填写：<code>BENCAO_SECRET_KEY</code>（务必修改）、可选的 <code>PADDLEOCR_ACCESS_TOKEN</code> 等。<code>.env</code> 永远不要提交。</p>
+<h3>2. 启动后端</h3>
+<pre><code class="language-powershell">pip install -r marker/backend/requirements.txt
+python -m uvicorn marker.backend.main:app --host 127.0.0.1 --port 18765
+</code></pre>
+<p>或使用脚本（PowerShell）：</p>
+<pre><code class="language-powershell">cd marker
+.\run_backend.ps1
+</code></pre>
+<h3>3. 启动前端</h3>
+<pre><code class="language-powershell">cd marker/frontend
+npm install
+npm run dev
+</code></pre>
+<p>默认地址：前端 http://127.0.0.1:30080 ，后端 http://127.0.0.1:18765 。</p>
+<h3>4. 登录</h3>
+<table>
+<thead>
+<tr>
+<th>角色</th>
+<th>账号</th>
+<th>密码</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>管理员</td>
+<td><code>admin</code></td>
+<td><code>admin123</code></td>
+</tr>
+<tr>
+<td>标注员</td>
+<td><code>annotator</code></td>
+<td><code>annotator123</code></td>
+</tr>
+<tr>
+<td>审核员</td>
+<td><code>reviewer</code></td>
+<td><code>reviewer123</code></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>默认账号仅用于首次体验，请登录后立即修改。</p>
+</blockquote>
+<h3>5. 运行测试</h3>
+<pre><code class="language-powershell">python -m pytest marker/tests
+</code></pre>
+<h2 id="目录结构">目录结构</h2>
+<pre><code>.
+├── .env.example              # 环境变量模板
+├── ANNOTATION_PLATFORM_V2.md # 平台设计与工作流说明
+└── marker/
+    ├── backend/              # FastAPI 后端（认证、书籍、工作流、OCR、语义、导出）
+    ├── frontend/             # React + Vite 前端
+    ├── schemas/              # 导出 JSON Schema（annotation v2 / v3）
+    ├── scripts/              # Unihan 导入、验收示例种子脚本
+    ├── tests/                # 后端测试
+    └── data/                 # 仅含版面行位置模板（运行时自动创建其余数据目录）
+</code></pre>
+<p>运行时生成的数据（SQLite 数据库、页面图片、OCR 原始结果、加密密钥、导出包）均落在 <code>marker/data/</code> 下，已由 <code>.gitignore</code> 排除。</p>
+<h2 id="数据与安全">数据与安全</h2>
+<ul>
+<li>OCR / 语义模型的访问令牌在数据库中使用 Fernet 加密存储，密钥文件位于本地数据目录，不进入仓库。</li>
+<li>全站测试模式可在系统设置中切换，凭据从 <code>.env</code> 读取（参见 <code>.env.example</code> 中 <code>BENCAO_TEST_*</code> 说明）。</li>
+<li>本项目默认面向本机（localhost）部署；如需对外暴露，请先修改 <code>BENCAO_SECRET_KEY</code>、<code>BENCAO_CORS_ORIGINS</code> 与默认账号密码。</li>
+</ul>
+<h2 id="license">License</h2>
+<p><a href="https://github.com/lesopio/tcm-annotation-platform/blob/main/LICENSE">MIT</a> © 2026 lesopio</p>
+</div></article></div></main>
+<footer><span>© 2026 lesopio</span><a href="#top">回到顶部 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M5 10l7-7 7 7"/></svg></a></footer>
+</div>
+<dialog id="viewer" aria-label="查看大图，点击关闭"><img alt=""></dialog><script src="site.js"></script></body></html>

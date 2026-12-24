@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器 · lesopio</title>
+<meta name="description" content="lesopio 的个人主页。古籍 OCR、离线相册、音乐播放器，还有一扇开往四季的车窗。">
+<meta name="theme-color" content="#faf9f6">
+<link rel="icon" href="assets/avatar.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 13.7A9 9 0 0 1 10.3 3.3a9 9 0 1 0 10.4 10.4Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="bloom" viewBox="0 0 24 24"><path d="M12 7C10-1 1 4 7 10C-2 9 1 20 9 15C4 23 16 24 14 16C20 23 26 13 17 12C26 9 19 0 12 7Z"/><circle cx="12" cy="12" r="1.6"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="M5 18C-2 5 14 7 21 2C21 17 14 24 5 18ZM3 21l12-12"/></symbol>
+<symbol id="flake" viewBox="0 0 24 24"><path d="M12 1v22M2.5 6.5l19 11m-19 0 19-11M9 3l3 3 3-3M9 21l3-3 3 3M3 10l4-1-1-4m12 0-1 4 4 1M3 14l4 1-1 4m12 0-1-4 4-1"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.11.8-.25.8-.56v-2.2c-3.2.7-3.87-1.35-3.87-1.35-.52-1.32-1.28-1.67-1.28-1.67-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.3-.52-1.47.11-3.05 0 0 .97-.31 3.16 1.18a11.2 11.2 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+</defs></svg>
+<div class="wrap">
+<header>
+<a class="logo" href="index.html" aria-label="lesopio 首页"><img src="assets/avatar.jpg" alt=""><span>lesopio</span></a>
+<nav class="menu" aria-label="主导航"><a href="index.html">首页</a><a href="projects.html">项目</a><a aria-current="page" href="articles.html">文章</a><a href="links.html">资源与友链</a><a href="about.html">关于</a><div class="social"><a class="tool" href="https://github.com/lesopio" aria-label="GitHub 主页" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#git"/></svg></a><a class="tool" aria-label="知乎主页" title="知乎主页" href="https://www.zhihu.com/people/45-8-44-43-84" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="zhihu" aria-hidden="true" fill="currentColor"><path d="M5.721 0C2.251 0 0 2.25 0 5.719V18.28C0 21.751 2.252 24 5.721 24h12.56C21.751 24 24 21.75 24 18.281V5.72C24 2.249 21.75 0 18.281 0zm1.964 4.078c-.271.73-.5 1.434-.68 2.11h4.587c.545-.006.445 1.168.445 1.171H9.384a58.104 58.104 0 01-.112 3.797h2.712c.388.023.393 1.251.393 1.266H9.183a9.223 9.223 0 01-.408 2.102l.757-.604c.452.456 1.512 1.712 1.906 2.177.473.681.063 2.081.063 2.081l-2.794-3.382c-.653 2.518-1.845 3.607-1.845 3.607-.523.468-1.58.82-2.64.516 2.218-1.73 3.44-3.917 3.667-6.497H4.491c0-.015.197-1.243.806-1.266h2.71c.024-.32.086-3.254.086-3.797H6.598c-.136.406-.158.447-.268.753-.594 1.095-1.603 1.122-1.907 1.155.906-1.821 1.416-3.6 1.591-4.064.425-1.124 1.671-1.125 1.671-1.125zM13.078 6h6.377v11.33h-2.573l-2.184 1.373-.401-1.373h-1.219zm1.313 1.219v8.86h.623l.263.937 1.455-.938h1.456v-8.86z"/></svg></a><button class="tool" id="full" aria-label="全屏" title="全屏"><svg class="ic" viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg></button><button class="tool" id="theme" aria-label="切换到深色模式"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#moon"/></svg></button></div>
+</nav></header>
+<main><div class="reader"><aside><a href="articles.html">全部文章</a><a href="71767522.html" aria-current="page">饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器</a><a href="65516953.html">我们是不是已经身处一场“大变革”中，只是还没意识到？</a></aside><article><h1>饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器</h1><div class="source">饼干味杏仁 · 2026.05.15<a href="https://www.coolapk.com/feed/71767522?s=ZDg4MGE1NmFhZmE5MDZnNmIyY2ZhMTN6a1675" target="_blank" rel="noopener">酷安原文</a></div><div class="prose"><div class="feed-article-message" style="margin: 16px;">
+<p><a class="feed-link-tag" href="https://www.coolapk.com/t/%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8?type=12">#音乐播放器#</a> <br/>
+经过了零零碎碎的时间开发与修复bug，终于做了一个能用的音乐播放器版本？<br/>
+<br/>
+⚠️多图警告⚠️<br/>
+<br/>
+这款播放器我用了谷歌的Jetpack Compose 构建，已经适配了手机端（横屏也做了）和平板端，然后windows端和鸿蒙端还在移植。</p>
+<div class="message-image-item">
+<img alt="饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器 配图" class="message-image" loading="lazy" src="assets/71767522-0.jpeg"/>
+</div>
+<p class="caption">主播放页面</p>
+<p>如图所示，这是主播放页面，目前的这个模糊取色背景我感觉已经能用了，但是现在的动态流光做的似乎还不太明显，后面应该会慢慢修改</p>
+<div class="message-image-item">
+<img alt="饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器 配图" class="message-image" loading="lazy" src="assets/71767522-1.gif"/>
+</div>
+<p class="caption">编码水平菜导致的</p>
+<p>目前的音乐还是只支持本地，本地播放自动扫描设备音频文件，推荐用音乐标签app来匹配歌词专辑图这些，后面看看能不能加上nas源与其他更多的源或者是服务器的支持。<br/>
+<br/>
+主题也是可以在设置里面选择Material 3 动态配色，同时做了状态栏悬浮歌词<!--break-->，内置一个简陋的均衡器（后面应该改成专业一点的）、还有一些睡眠定时与播放历史统计等零碎的小功能</p>
+<div class="message-image-item">
+<img alt="饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器 配图" class="message-image" loading="lazy" src="assets/71767522-2.jpeg"/>
+</div>
+<p class="caption">主页</p>
+<p>然后是歌词页，我感觉也是挺好看的。</p>
+<div class="message-image-item">
+<img alt="饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器 配图" class="message-image" loading="lazy" src="assets/71767522-3.jpeg"/>
+</div>
+<p class="caption">歌词页</p>
+<p>技术栈<br/>
+<br/>
+Kotlin 2.0.20<br/>
+├── Jetpack Compose 1.7.6 <br/>
+UI 框架 <br/>
+├── Material 3 1.3.1 设计语言<!--break--> <br/>
+├── Media3 ExoPlayer 1.4.1 音频播放引擎 ├── Coil 2.7.0 图片加载与处理 <br/>
+├── Window Size Class 自适应布局<br/>
+<br/>
+系统要求Android 8.0（API 26）及以上<br/>
+授予「本地音频文件读取和悬浮窗」权限<br/>
+<br/>
+目前稳定版放夸克网盘了，测试版这两天也会上传github</p>
+<div class="message-image-item">
+<img alt="饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器 配图" class="message-image" loading="lazy" src="assets/71767522-4.jpeg"/>
+</div>
+<p class="caption">测试版动画丝滑且卡顿，我已急哭</p>
+<p>夸克网盘 链接：<a class="feed-link-url" href="https://pan.quark.cn/s/3f733ef9a167" rel="nofollow" target="_blank" title="https://pan.quark.cn/s/3f733ef9a167">查看链接</a><br/>
+ 提取码：HiLw<br/>
+<br/>
+感兴趣可以给孩子的github项目点个star~<br/>
+<a class="feed-link-url" href="https://github.com/lesopio/CookieMusic" rel="nofollow" target="_blank" title="https://github.com/lesopio/CookieMusic">查看链接</a><br/>
+<br/>
+测试版会发布在上面<!--break-->，目前是一个加了动画和深夜模式的，如下图<br/>
+后期还会加上机器学习的歌词播放逐字高亮，读取手机UI圆角自适应等功能，或者大家有什么好点子也可以谈谈？（如果有的话）<br/>
+<br/>
+然后放几张测试版深夜模式的图</p>
+<div class="message-image-item">
+<img alt="饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器 配图" class="message-image" loading="lazy" src="assets/71767522-5.jpeg"/>
+</div>
+<p class="caption">1</p>
+<div class="message-image-item">
+<img alt="饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器 配图" class="message-image" loading="lazy" src="assets/71767522-6.jpeg"/>
+</div>
+<p class="caption">2</p>
+<div class="message-image-item">
+<img alt="饼干音乐，一款采用 Material 3 动态配色的安卓原生音乐播放器 配图" class="message-image" loading="lazy" src="assets/71767522-7.jpeg"/>
+</div>
+<p class="caption">3</p>
+</div></div></article></div></main>
+<footer><span>© 2026 lesopio</span><a href="#top">回到顶部 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M5 10l7-7 7 7"/></svg></a></footer>
+</div>
+<dialog id="viewer" aria-label="查看大图，点击关闭"><img alt=""></dialog><script src="site.js"></script></body></html>

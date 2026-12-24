@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>evil-ccusage · lesopio</title>
+<meta name="description" content="lesopio 的个人主页。古籍 OCR、离线相册、音乐播放器，还有一扇开往四季的车窗。">
+<meta name="theme-color" content="#faf9f6">
+<link rel="icon" href="assets/avatar.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 13.7A9 9 0 0 1 10.3 3.3a9 9 0 1 0 10.4 10.4Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="bloom" viewBox="0 0 24 24"><path d="M12 7C10-1 1 4 7 10C-2 9 1 20 9 15C4 23 16 24 14 16C20 23 26 13 17 12C26 9 19 0 12 7Z"/><circle cx="12" cy="12" r="1.6"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><path d="M5 18C-2 5 14 7 21 2C21 17 14 24 5 18ZM3 21l12-12"/></symbol>
+<symbol id="flake" viewBox="0 0 24 24"><path d="M12 1v22M2.5 6.5l19 11m-19 0 19-11M9 3l3 3 3-3M9 21l3-3 3 3M3 10l4-1-1-4m12 0-1 4 4 1M3 14l4 1-1 4m12 0-1-4 4-1"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.11.8-.25.8-.56v-2.2c-3.2.7-3.87-1.35-3.87-1.35-.52-1.32-1.28-1.67-1.28-1.67-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.3-.52-1.47.11-3.05 0 0 .97-.31 3.16 1.18a11.2 11.2 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+</defs></svg>
+<div class="wrap">
+<header>
+<a class="logo" href="index.html" aria-label="lesopio 首页"><img src="assets/avatar.jpg" alt=""><span>lesopio</span></a>
+<nav class="menu" aria-label="主导航"><a href="index.html">首页</a><a aria-current="page" href="projects.html">项目</a><a href="articles.html">文章</a><a href="links.html">资源与友链</a><a href="about.html">关于</a><div class="social"><a class="tool" href="https://github.com/lesopio" aria-label="GitHub 主页" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#git"/></svg></a><a class="tool" aria-label="知乎主页" title="知乎主页" href="https://www.zhihu.com/people/45-8-44-43-84" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="zhihu" aria-hidden="true" fill="currentColor"><path d="M5.721 0C2.251 0 0 2.25 0 5.719V18.28C0 21.751 2.252 24 5.721 24h12.56C21.751 24 24 21.75 24 18.281V5.72C24 2.249 21.75 0 18.281 0zm1.964 4.078c-.271.73-.5 1.434-.68 2.11h4.587c.545-.006.445 1.168.445 1.171H9.384a58.104 58.104 0 01-.112 3.797h2.712c.388.023.393 1.251.393 1.266H9.183a9.223 9.223 0 01-.408 2.102l.757-.604c.452.456 1.512 1.712 1.906 2.177.473.681.063 2.081.063 2.081l-2.794-3.382c-.653 2.518-1.845 3.607-1.845 3.607-.523.468-1.58.82-2.64.516 2.218-1.73 3.44-3.917 3.667-6.497H4.491c0-.015.197-1.243.806-1.266h2.71c.024-.32.086-3.254.086-3.797H6.598c-.136.406-.158.447-.268.753-.594 1.095-1.603 1.122-1.907 1.155.906-1.821 1.416-3.6 1.591-4.064.425-1.124 1.671-1.125 1.671-1.125zM13.078 6h6.377v11.33h-2.573l-2.184 1.373-.401-1.373h-1.219zm1.313 1.219v8.86h.623l.263.937 1.455-.938h1.456v-8.86z"/></svg></a><button class="tool" id="full" aria-label="全屏" title="全屏"><svg class="ic" viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg></button><button class="tool" id="theme" aria-label="切换到深色模式"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#moon"/></svg></button></div>
+</nav></header>
+<main><div class="reader"><aside><a href="projects.html">全部项目</a><a href="CookieMusic.html">CookieMusic</a><a href="photosee.html">PhotoSee</a><a href="tcm-annotation-platform.html">本草古籍标注平台</a><a href="evil-ccusage.html" aria-current="page">evil-ccusage</a></aside><article><h1>evil-ccusage</h1><div class="source">lesopio / evil-ccusage · README<a href="https://github.com/lesopio/evil-ccusage" target="_blank" rel="noopener">GitHub 仓库</a></div><div class="prose"><div align="center">
+
+<p><strong>零依赖的本地 AI CLI 用量监控面板</strong>
+<strong>A zero-dependency local dashboard for AI CLI token &amp; cost usage</strong></p>
+<p><a href="https://nodejs.org"><img alt="Node" loading="lazy" src="assets/evil-ccusage-0.svg"/></a>
+<img alt="Dependencies" loading="lazy" src="assets/evil-ccusage-1.svg"/>
+<a href="https://github.com/lesopio/evil-ccusage/blob/main/LICENSE"><img alt="License" loading="lazy" src="assets/evil-ccusage-2.svg"/></a>
+<img alt="Platform" loading="lazy" src="assets/evil-ccusage-3.svg"/></p>
+<p><a href="#%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87">简体中文</a> · <a href="#english">English</a></p>
+</div>
+<hr/>
+<h2 id="简体中文">简体中文</h2>
+<blockquote>
+<p>截图均来自内置演示模式（<code>?demo=1</code>），数据为<strong>合成的虚构数据</strong>，不含任何真实用量、路径或项目名。</p>
+</blockquote>
+<p><img alt="概览" loading="lazy" src="assets/evil-ccusage-4.png"/></p>
+<h3>这是什么</h3>
+<p>一个跑在本机的单页面板，把 <code>ccusage</code> CLI 的统计和各个 AI 编程 Agent 自己的本地数据库汇总到一处，回答三个问题：<strong>花了多少钱、Token 去哪了、哪个模型/项目用得最多。</strong></p>
+<ul>
+<li>服务端只使用 Node.js 内置模块，<strong>不需要 <code>npm install</code></strong></li>
+<li>前端单文件，Chart.js、图标、字体全部本地内置，<strong>完全离线可用</strong></li>
+<li>只读访问本地数据，无遥测、不上传任何内容</li>
+</ul>
+<h3>功能</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>多来源汇总</strong></td>
+<td><code>ccusage</code> CLI + ZCode / Alma / Antigravity 本地数据库 + 可选的代理用量库 + Codex 历史恢复</td>
+</tr>
+<tr>
+<td><strong>6 个标签页</strong></td>
+<td>概览、趋势、月报、模型、会话、区块</td>
+</tr>
+<tr>
+<td><strong>11 张图表</strong></td>
+<td>按模型多折线趋势、每日花费、Agent 占比环图、Token 构成、模型散点、模型环图、月度双轴、活跃热力图、Token 活动热力图、区块时间线</td>
+</tr>
+<tr>
+<td><strong>月报</strong></td>
+<td>任意月份切换、环比、输入/输出/缓存明细、Top 模型</td>
+</tr>
+<tr>
+<td><strong>会话浏览</strong></td>
+<td>按项目分组、搜索、排序、置顶、查看完整对话</td>
+</tr>
+<tr>
+<td><strong>价格体系</strong></td>
+<td>按模型覆盖单价 + 按日期分段的价格历史（涨价/降价后，历史月份仍按当时价格计算）</td>
+</tr>
+<tr>
+<td><strong>演示模式</strong></td>
+<td><code>?demo=1</code> 加载合成数据，无需安装任何工具即可预览</td>
+</tr>
+</tbody>
+</table>
+<h3>截图</h3>
+<p><strong>趋势</strong>：按模型拆分的 Token 趋势、花费、Agent 占比、Top 10 模型</p>
+<p><img alt="趋势" loading="lazy" src="assets/evil-ccusage-5.png"/></p>
+<table>
+<tr>
+<td width="50%"><b>模型</b>：全部模型的使用时间 × Token 散点、Token 占比<br/><br/><img alt="模型" loading="lazy" src="assets/evil-ccusage-6.png"/></td>
+<td width="50%"><b>月报</b>：月份切换、环比、逐月明细<br/><br/><img alt="月报" loading="lazy" src="assets/evil-ccusage-7.png"/></td>
+</tr>
+</table>
+<h3>快速开始</h3>
+<p><strong>要求</strong>：Node.js ≥ 22.5（用到内置的 <code>node:sqlite</code>），以及全局安装的 <a href="https://github.com/ryoppippi/ccusage"><code>ccusage</code></a>。</p>
+<pre><code class="language-bash"># 1. 安装 ccusage（面板会调用它读取 Claude Code / Codex / OpenCode 等的用量）
+npm install -g ccusage
+
+# 2. （推荐）让 ccusage 保持离线，不再联网取价格表
+#    编辑 ~/.claude/ccusage.json，写入：{"defaults":{"offline":true}}
+
+# 3. 启动
+git clone https://github.com/lesopio/evil-ccusage.git
+cd evil-ccusage
+npm start            # 或者直接：node server.js
+</code></pre>
+<p>Windows 上也可以直接双击 <code>start.bat</code>。启动后打开 <a href="http://localhost:7842">http://localhost:7842</a>。</p>
+<p>只装了其中一部分工具？没关系，没装的数据源会被自动跳过。</p>
+<p><strong>只想看看效果？</strong> 启动后访问 <a href="http://localhost:7842/?demo=1">http://localhost:7842/?demo=1</a> 即可，不需要安装 ccusage。</p>
+<h3>配置</h3>
+<p>所有配置都是可选的环境变量：</p>
+<table>
+<thead>
+<tr>
+<th>变量</th>
+<th>作用</th>
+<th>默认值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PORT</code></td>
+<td>面板端口</td>
+<td><code>7842</code></td>
+</tr>
+<tr>
+<td><code>ZCODE_DB_PATH</code></td>
+<td>ZCode CLI 的 SQLite 库</td>
+<td><code>~/.zcode/cli/db/db.sqlite</code></td>
+</tr>
+<tr>
+<td><code>ALMA_DB_PATH</code></td>
+<td>Alma 的会话数据库</td>
+<td>平台应用数据目录下的 <code>alma/chat_threads.db</code></td>
+</tr>
+<tr>
+<td><code>ECPROXY_DB_PATH</code></td>
+<td>代理用量库（<code>usage_events</code> 表）</td>
+<td><strong>未设置 = 跳过</strong></td>
+</tr>
+<tr>
+<td><code>ANTIGRAVITY_DIR</code></td>
+<td>Antigravity 会话目录</td>
+<td><code>~/.gemini/antigravity/conversations</code></td>
+</tr>
+<tr>
+<td><code>CODEX_DIR</code></td>
+<td>Codex 会话 jsonl 目录</td>
+<td><code>~/.codex/sessions</code></td>
+</tr>
+<tr>
+<td><code>CODEX_STATE_DB</code></td>
+<td>Codex 桌面端状态库</td>
+<td><code>~/.codex/state_5.sqlite</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>价格</strong>读取 ccusage 自己的配置，本工具不单独维护一份：</p>
+<pre><code class="language-jsonc">// ~/.claude/ccusage.json
+{
+  "defaults": {
+    "offline": true,
+    "pricingOverrides": {
+      "your-model": {
+        "inputCostPerToken": 0.000001,
+        "outputCostPerToken": 0.000005,
+        "cacheReadInputTokenCost": 0.0000001,
+        "cacheCreationInputTokenCost": 0.00000125
+      }
+    }
+  }
+}
+</code></pre>
+<p><strong>价格历史</strong>（可选）——某模型调价后，让历史月份仍按当时价格计算：</p>
+<pre><code class="language-jsonc">// ~/.claude/ccusage-price-history.json
+{
+  "your-model": [
+    { "until": "2026-09-25", "inputCostPerToken": 0.000005, "outputCostPerToken": 0.00003 },
+    { "from":  "2026-09-26", "inputCostPerToken": 0.000004, "outputCostPerToken": 0.00002 }
+  ]
+}
+</code></pre>
+<p><strong>Codex 历史恢复</strong>（可选）：如果 Codex 的会话 jsonl 已被清理，可依据桌面端状态库里的累计快照估算历史用量。需要你先在自己的机器上标定一次，设置 <code>CODEX_ANCHOR_ADDITIVE</code>、<code>CODEX_ANCHOR_TIME</code>、<code>CODEX_HIST_UNIT_COST</code> 三个变量；不设置则不启用。详见 <code>server.js</code> 顶部注释。</p>
+<h3>架构</h3>
+<pre><code class="language-mermaid">flowchart LR
+    subgraph local["本机 / Local machine"]
+        A["ccusage CLI&lt;br/&gt;daily · weekly · monthly · session · blocks"]
+        B["ZCode SQLite"]
+        C["Alma SQLite"]
+        D["Antigravity SQLite"]
+        E["Proxy usage SQLite&lt;br/&gt;(optional)"]
+        F["Codex state DB&lt;br/&gt;(optional)"]
+        S["server.js&lt;br/&gt;Node built-ins only · 127.0.0.1"]
+        U["index.html&lt;br/&gt;Chart.js · Lucide · Funnel"]
+        P["~/.claude/ccusage.json&lt;br/&gt;prices"]
+    end
+    A --&gt; S
+    B --&gt; S
+    C --&gt; S
+    D --&gt; S
+    E --&gt; S
+    F --&gt; S
+    P --&gt; S
+    S --&gt;|"GET /api/data /api/sessions"| U
+</code></pre>
+<p>Token 口径统一为 <code>ccusage</code> 的<strong>可加口径</strong>：<code>总量 = 输入 + 输出 + 缓存读 + 缓存写</code>。部分 Agent 的数据库把缓存算进"输入"，服务端会自动扣减。</p>
+<h3>隐私与安全</h3>
+<ul>
+<li>服务只监听 <code>127.0.0.1</code>，不对外网开放；API <strong>没有鉴权</strong>，请不要改成 <code>0.0.0.0</code> 或映射到公网</li>
+<li>接口会返回会话标题、项目路径和对话正文，这些内容只在你自己的机器上</li>
+<li>所有数据库以只读方式打开；唯一的对外命令是调用 <code>ccusage</code></li>
+<li>无遥测、无统计、不发起任何网络请求</li>
+</ul>
+<h3>排错</h3>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Port 7842 already in use</code></td>
+<td>换端口：<code>PORT=8080 node server.js</code></td>
+</tr>
+<tr>
+<td>启动时报 <code>node:sqlite</code> 相关错误</td>
+<td>Node 版本过低，请升级到 22.5 以上</td>
+</tr>
+<tr>
+<td>页面空白 / 一直没有数据</td>
+<td>确认 <code>ccusage daily --json</code> 能正常输出；未安装时服务端会跳过该来源</td>
+</tr>
+<tr>
+<td>某模型成本显示为 0</td>
+<td>没有该模型的价格，在 <code>pricingOverrides</code> 里补一条</td>
+</tr>
+</tbody>
+</table>
+<h3>开发</h3>
+<pre><code class="language-bash">npm run demo        # 重新生成演示数据（固定随机种子，结果可复现）
+</code></pre>
+<pre><code>server.js                 服务端（零依赖）
+public/index.html         前端单文件
+public/vendor/            Chart.js 4.4.3 · Lucide 0.469.0 · Funnel 字体
+public/demo/              演示模式用的合成数据
+scripts/gen-demo.mjs      演示数据生成器
+docs/screenshots/         README 截图
+licenses/                 第三方许可证全文
+</code></pre>
+<h3>许可</h3>
+<p><a href="https://github.com/lesopio/evil-ccusage/blob/main/LICENSE">MIT</a> © 2026 lesopio</p>
+<p>第三方组件：Chart.js (MIT)、Lucide (ISC)、Funnel Sans / Funnel Display (OFL-1.1)。全文见 <a href="https://github.com/lesopio/evil-ccusage/blob/main/licenses/"><code>licenses/</code></a>。<code>ccusage</code> 为外部依赖，按其自身的 MIT 许可发布。</p>
+<hr/>
+<h2 id="english">English</h2>
+<blockquote>
+<p>All screenshots come from the built-in demo mode (<code>?demo=1</code>) and show <strong>synthetic data</strong> — no real usage, paths or project names.</p>
+</blockquote>
+<p><img alt="Overview" loading="lazy" src="assets/evil-ccusage-4.png"/></p>
+<h3>What it is</h3>
+<p>A single-page dashboard that runs on your own machine and merges the numbers reported by the <code>ccusage</code> CLI with the local databases of several AI coding agents, so you can answer three questions: <strong>how much did it cost, where did the tokens go, and which model or project used the most.</strong></p>
+<ul>
+<li>The server uses Node.js built-in modules only — <strong>no <code>npm install</code> needed</strong></li>
+<li>A single-file frontend with Chart.js, icons and fonts vendored locally — <strong>works fully offline</strong></li>
+<li>Read-only access to local data. No telemetry, nothing leaves your machine</li>
+</ul>
+<h3>Features</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Many sources, one view</strong></td>
+<td><code>ccusage</code> CLI + ZCode / Alma / Antigravity local databases + an optional proxy usage DB + Codex history recovery</td>
+</tr>
+<tr>
+<td><strong>6 tabs</strong></td>
+<td>Overview, Trends, Monthly, Models, Sessions, Blocks</td>
+</tr>
+<tr>
+<td><strong>11 charts</strong></td>
+<td>per-model token trend, daily cost, agent share donut, token composition, model scatter, model donut, monthly dual-axis, activity heatmap, token activity heatmap, block timeline</td>
+</tr>
+<tr>
+<td><strong>Monthly report</strong></td>
+<td>switch between months, month-over-month deltas, input/output/cache breakdown, top models</td>
+</tr>
+<tr>
+<td><strong>Session browser</strong></td>
+<td>grouped by project, search, sort, pin, full conversation view</td>
+</tr>
+<tr>
+<td><strong>Pricing</strong></td>
+<td>per-model price overrides plus date-ranged price history, so past months keep their old prices after a model gets cheaper (or more expensive)</td>
+</tr>
+<tr>
+<td><strong>Demo mode</strong></td>
+<td><code>?demo=1</code> loads a synthetic dataset, no tooling required</td>
+</tr>
+</tbody>
+</table>
+<h3>Screenshots</h3>
+<p><strong>Trends</strong>: per-model token trend, spend, agent share, top 10 models</p>
+<p><img alt="Trends" loading="lazy" src="assets/evil-ccusage-5.png"/></p>
+<table>
+<tr>
+<td width="50%"><b>Models</b>: first-use date × tokens scatter for every model, token share<br/><br/><img alt="Models" loading="lazy" src="assets/evil-ccusage-6.png"/></td>
+<td width="50%"><b>Monthly</b>: month switcher, deltas, per-month table<br/><br/><img alt="Monthly" loading="lazy" src="assets/evil-ccusage-7.png"/></td>
+</tr>
+</table>
+<h3>Quick start</h3>
+<p><strong>Requirements</strong>: Node.js ≥ 22.5 (the server uses the built-in <code>node:sqlite</code>) and a global <a href="https://github.com/ryoppippi/ccusage"><code>ccusage</code></a>.</p>
+<pre><code class="language-bash"># 1. Install ccusage (the dashboard shells out to it for Claude Code / Codex / OpenCode usage)
+npm install -g ccusage
+
+# 2. (Recommended) keep ccusage offline so it never fetches a price table
+#    edit ~/.claude/ccusage.json: {"defaults":{"offline":true}}
+
+# 3. Run
+git clone https://github.com/lesopio/evil-ccusage.git
+cd evil-ccusage
+npm start            # or simply: node server.js
+</code></pre>
+<p>On Windows you can double-click <code>start.bat</code> instead. Open <a href="http://localhost:7842">http://localhost:7842</a>.</p>
+<p>Only use some of these tools? Fine — sources that are not installed are skipped automatically.</p>
+<p><strong>Just want to look around?</strong> Start the server and open <a href="http://localhost:7842/?demo=1">http://localhost:7842/?demo=1</a>; ccusage is not needed.</p>
+<h3>Configuration</h3>
+<p>Everything is an optional environment variable:</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PORT</code></td>
+<td>dashboard port</td>
+<td><code>7842</code></td>
+</tr>
+<tr>
+<td><code>ZCODE_DB_PATH</code></td>
+<td>ZCode CLI SQLite database</td>
+<td><code>~/.zcode/cli/db/db.sqlite</code></td>
+</tr>
+<tr>
+<td><code>ALMA_DB_PATH</code></td>
+<td>Alma thread database</td>
+<td><code>alma/chat_threads.db</code> under the platform app-data directory</td>
+</tr>
+<tr>
+<td><code>ECPROXY_DB_PATH</code></td>
+<td>proxy usage DB (<code>usage_events</code> table)</td>
+<td><strong>unset = skipped</strong></td>
+</tr>
+<tr>
+<td><code>ANTIGRAVITY_DIR</code></td>
+<td>Antigravity conversations directory</td>
+<td><code>~/.gemini/antigravity/conversations</code></td>
+</tr>
+<tr>
+<td><code>CODEX_DIR</code></td>
+<td>Codex session jsonl directory</td>
+<td><code>~/.codex/sessions</code></td>
+</tr>
+<tr>
+<td><code>CODEX_STATE_DB</code></td>
+<td>Codex desktop state database</td>
+<td><code>~/.codex/state_5.sqlite</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Prices</strong> are read from ccusage's own config — this tool does not keep a second copy:</p>
+<pre><code class="language-jsonc">// ~/.claude/ccusage.json
+{
+  "defaults": {
+    "offline": true,
+    "pricingOverrides": {
+      "your-model": {
+        "inputCostPerToken": 0.000001,
+        "outputCostPerToken": 0.000005,
+        "cacheReadInputTokenCost": 0.0000001,
+        "cacheCreationInputTokenCost": 0.00000125
+      }
+    }
+  }
+}
+</code></pre>
+<p><strong>Price history</strong> (optional) — keep old prices for old months after a model changes price:</p>
+<pre><code class="language-jsonc">// ~/.claude/ccusage-price-history.json
+{
+  "your-model": [
+    { "until": "2026-09-25", "inputCostPerToken": 0.000005, "outputCostPerToken": 0.00003 },
+    { "from":  "2026-09-26", "inputCostPerToken": 0.000004, "outputCostPerToken": 0.00002 }
+  ]
+}
+</code></pre>
+<p><strong>Codex history recovery</strong> (optional): if Codex session files were cleaned up, past usage can be estimated from the cumulative snapshots kept in the desktop state database. You must calibrate it once on your own machine by setting <code>CODEX_ANCHOR_ADDITIVE</code>, <code>CODEX_ANCHOR_TIME</code> and <code>CODEX_HIST_UNIT_COST</code>; leave them unset to disable. See the comment at the top of <code>server.js</code>.</p>
+<h3>Architecture</h3>
+<pre><code class="language-mermaid">flowchart LR
+    subgraph local["Local machine"]
+        A["ccusage CLI&lt;br/&gt;daily · weekly · monthly · session · blocks"]
+        B["ZCode SQLite"]
+        C["Alma SQLite"]
+        D["Antigravity SQLite"]
+        E["Proxy usage SQLite&lt;br/&gt;(optional)"]
+        F["Codex state DB&lt;br/&gt;(optional)"]
+        S["server.js&lt;br/&gt;Node built-ins only · 127.0.0.1"]
+        U["index.html&lt;br/&gt;Chart.js · Lucide · Funnel"]
+        P["~/.claude/ccusage.json&lt;br/&gt;prices"]
+    end
+    A --&gt; S
+    B --&gt; S
+    C --&gt; S
+    D --&gt; S
+    E --&gt; S
+    F --&gt; S
+    P --&gt; S
+    S --&gt;|"GET /api/data /api/sessions"| U
+</code></pre>
+<p>Token totals follow the <strong>additive convention used by ccusage</strong>: <code>total = input + output + cache read + cache write</code>. Some agent databases count cached tokens as part of "input"; the server subtracts them automatically.</p>
+<h3>Privacy &amp; security</h3>
+<ul>
+<li>The server binds to <code>127.0.0.1</code> only. The API has <strong>no authentication</strong> — do not bind it to <code>0.0.0.0</code> or expose it to a network</li>
+<li>Endpoints return session titles, project paths and conversation bodies. That content stays on your machine</li>
+<li>Every database is opened read-only. The only external command is <code>ccusage</code></li>
+<li>No telemetry, no analytics, no outbound requests</li>
+</ul>
+<h3>Troubleshooting</h3>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Port 7842 already in use</code></td>
+<td>use another port: <code>PORT=8080 node server.js</code></td>
+</tr>
+<tr>
+<td><code>node:sqlite</code> error on startup</td>
+<td>Node is too old — upgrade to 22.5 or later</td>
+</tr>
+<tr>
+<td>Blank page / no data</td>
+<td>make sure <code>ccusage daily --json</code> works; the source is skipped when ccusage is missing</td>
+</tr>
+<tr>
+<td>A model shows a cost of 0</td>
+<td>no price for that model — add it to <code>pricingOverrides</code></td>
+</tr>
+</tbody>
+</table>
+<h3>Development</h3>
+<pre><code class="language-bash">npm run demo        # regenerate the synthetic demo data (fixed seed, reproducible)
+</code></pre>
+<pre><code>server.js                 server (zero dependencies)
+public/index.html         single-file frontend
+public/vendor/            Chart.js 4.4.3 · Lucide 0.469.0 · Funnel fonts
+public/demo/              synthetic data for demo mode
+scripts/gen-demo.mjs      demo data generator
+docs/screenshots/         README screenshots
+licenses/                 third-party license texts
+</code></pre>
+<h3>License</h3>
+<p><a href="https://github.com/lesopio/evil-ccusage/blob/main/LICENSE">MIT</a> © 2026 lesopio</p>
+<p>Third-party components: Chart.js (MIT), Lucide (ISC), Funnel Sans / Funnel Display (OFL-1.1). Full texts in <a href="https://github.com/lesopio/evil-ccusage/blob/main/licenses/"><code>licenses/</code></a>. <code>ccusage</code> is an external dependency distributed under its own MIT license.</p>
+</div></article></div></main>
+<footer><span>© 2026 lesopio</span><a href="#top">回到顶部 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M5 10l7-7 7 7"/></svg></a></footer>
+</div>
+<dialog id="viewer" aria-label="查看大图，点击关闭"><img alt=""></dialog><script src="site.js"></script></body></html>
