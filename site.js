@@ -82,23 +82,40 @@ if (publicHosts.includes(location.hostname)) {
   });
 }
 
-const toolsPanel=document.querySelector('header .social');
-const toolsToggle=document.createElement('button');
-toolsToggle.className='more-tools';
-toolsToggle.setAttribute('aria-label','更多工具');
-toolsPanel.id='social-tools';
-toolsToggle.setAttribute('aria-controls',toolsPanel.id);
-toolsToggle.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>';
-toolsPanel.before(toolsToggle);
-function setTools(open){
- toolsToggle.setAttribute('aria-expanded',String(open));
- toolsPanel.classList.toggle('open',open);
+const nav=document.querySelector('header nav');
+const social=nav.querySelector('.social');
+const pages=Array.from(nav.querySelectorAll(':scope > a'));
+const panel=document.createElement('div');
+panel.className='nav-panel';
+panel.id='page-menu';
+const toggleNav=document.createElement('button');
+toggleNav.className='nav-toggle';
+toggleNav.setAttribute('aria-label','导航菜单');
+toggleNav.setAttribute('aria-controls',panel.id);
+toggleNav.innerHTML='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>';
+function showMenu(open){
+ panel.hidden=!open;
+ toggleNav.setAttribute('aria-expanded',String(open));
 }
-setTools(false);
-toolsToggle.onclick=()=>setTools(!toolsPanel.classList.contains('open'));
-document.addEventListener('click',event=>{if(!toolsToggle.contains(event.target))setTools(false)});
-document.addEventListener('keydown',event=>{
- if(event.key==='Escape'&&toolsPanel.classList.contains('open')){setTools(false);toolsToggle.focus()}
+const narrow=matchMedia('(max-width:600px)');
+function placeMenu(){
+ showMenu(false);
+ if(narrow.matches){
+  panel.append(...pages);
+  nav.append(toggleNav,panel);
+ }else{
+  social.before(...pages);
+  toggleNav.remove();
+  panel.remove();
+ }
+}
+placeMenu();
+narrow.addEventListener('change',placeMenu);
+toggleNav.onclick=()=>showMenu(panel.hidden);
+document.addEventListener('click',e=>{if(!toggleNav.contains(e.target))showMenu(false)});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!panel.hidden){showMenu(false);toggleNav.focus()}
 });
-document.addEventListener('focusin',event=>{if(!toolsPanel.contains(event.target)&&event.target!==toolsToggle)setTools(false)});
-matchMedia('(max-width:600px)').addEventListener('change',()=>setTools(false));
+document.addEventListener('focusin',e=>{
+ if(!panel.contains(e.target)&&e.target!==toggleNav)showMenu(false);
+});
