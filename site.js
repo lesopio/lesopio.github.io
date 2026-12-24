@@ -81,3 +81,24 @@ if (publicHosts.includes(location.hostname)) {
     link.href = target.href;
   });
 }
+
+const toolsPanel=document.querySelector('header .social');
+const toolsToggle=document.createElement('button');
+toolsToggle.className='more-tools';
+toolsToggle.setAttribute('aria-label','更多工具');
+toolsPanel.id='social-tools';
+toolsToggle.setAttribute('aria-controls',toolsPanel.id);
+toolsToggle.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>';
+toolsPanel.before(toolsToggle);
+function setTools(open){
+ toolsToggle.setAttribute('aria-expanded',String(open));
+ toolsPanel.classList.toggle('open',open);
+}
+setTools(false);
+toolsToggle.onclick=()=>setTools(!toolsPanel.classList.contains('open'));
+document.addEventListener('click',event=>{if(!toolsToggle.contains(event.target))setTools(false)});
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape'&&toolsPanel.classList.contains('open')){setTools(false);toolsToggle.focus()}
+});
+document.addEventListener('focusin',event=>{if(!toolsPanel.contains(event.target)&&event.target!==toolsToggle)setTools(false)});
+matchMedia('(max-width:600px)').addEventListener('change',()=>setTools(false));
