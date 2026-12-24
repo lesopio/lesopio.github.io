@@ -228,3 +228,14 @@ article{min-width:0;overflow-wrap:anywhere}.source{color:var(--muted);font:14px/
 @media(max-width:730px){#swatches{grid-template-columns:1fr}.bar{display:grid;grid-template-columns:1fr 1fr}.bar>*{width:100%;min-width:0}#shuffle{grid-column:span 2}.pick{gap:4px;padding:0 4px}.bar select{text-align:center}#colors button{font-size:12px}.pal-heading p{font-size:12px}}
 @media(max-width:600px){header{height:auto;min-height:94px;position:relative;padding-bottom:40px}header .logo span{display:block}header .menu{position:absolute;left:0;right:0;bottom:0;justify-content:space-between;gap:0}header .menu>a:first-child{display:flex}header .social{position:absolute;right:0;bottom:47px;gap:7px}header .social .tool{width:30px;height:36px}header .menu>a{font-size:14px;height:39px}.palette{margin-top:22px}.filters button{font-size:13px;padding:5px 10px}.pal-heading h2{font-size:20px}.pal-heading small{display:none}}
 @media(max-width:400px){.strip button,#colors button{font-size:10px}header .menu>a{font-size:12px}.pal-heading{gap:7px}.filters button{padding:4px 7px}.bar{padding:10px}.pal-name{padding:10px 12px}}
+
+@media(max-width:600px){
+ header{min-height:112px;padding-bottom:52px}
+ header .menu{bottom:9px;display:grid;grid-template-columns:repeat(3,1fr) 1.85fr 1fr 1fr;border-top:1px solid var(--line)}
+ header .menu>a{justify-content:center;height:44px;font-size:clamp(12px,3.7vw,15px)}
+ header .menu>a[aria-current]:after{bottom:3px}
+ header .social{bottom:53px;gap:0;right:-7px}
+ header .social .tool{width:clamp(37px,11vw,44px);height:44px}
+ header .social .ic,header .social .zhihu{width:19px;height:19px}
+ header .social:before{display:none}
+}
